@@ -49,6 +49,10 @@ abstract final class CitexaTheme {
           side: BorderSide(color: colors.outline),
         ),
       ),
+      // Never purple on text: it disappears on the dark theme.
+      textButtonTheme: TextButtonThemeData(
+        style: TextButton.styleFrom(foregroundColor: colors.textPrimary),
+      ),
       fontFamily: bodyFontFamily,
       textTheme: CitexaTypography.textTheme(colors.textPrimary),
       splashFactory: InkSparkle.splashFactory,

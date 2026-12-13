@@ -131,8 +131,9 @@ class AppButton extends StatelessWidget {
         return colors.onSecondary;
       case AppButtonVariant.danger:
         return colors.onError;
+      // Never purple on text: it disappears on the dark theme.
       case AppButtonVariant.ghost:
-        return colors.primary;
+        return colors.textPrimary;
     }
   }
 }
